@@ -62,7 +62,7 @@ While the version stays below `1.0.0` the API may still change — see
 
 ```kotlin
 dependencies {
-    implementation("io.github.silicontaiga:kotlin-money:0.1.0")
+    implementation("io.github.silicontaiga:kotlin-money:0.1.1")
 }
 ```
 
@@ -95,7 +95,7 @@ repositories {
 }
 
 dependencies {
-    implementation("io.github.silicontaiga:kotlin-money:0.1.1-SNAPSHOT")
+    implementation("io.github.silicontaiga:kotlin-money:0.1.2-SNAPSHOT")
 }
 ```
 
