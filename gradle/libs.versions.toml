@@ -5,7 +5,7 @@
 kotlin = "2.5.0"
 # The sibling library, and this project's only runtime dependency. It is exported as `api`
 # because Percentage appears in this library's own public signatures.
-kotlin-percentage = "0.1.0"
+kotlin-percentage = "0.1.1"
 kotest = "6.2.7"
 # Drives a real kotlinc over source snippets, so the API's "this must not compile"
 # guarantees are tested rather than assumed. Used only by the compilationTest suite, which runs
