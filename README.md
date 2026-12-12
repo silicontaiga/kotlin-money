@@ -5,7 +5,7 @@
 [![codecov](https://codecov.io/gh/silicontaiga/kotlin-money/branch/main/graph/badge.svg)](https://codecov.io/gh/silicontaiga/kotlin-money)
 [![docs](https://img.shields.io/website?url=https%3A%2F%2Fsilicontaiga.github.io%2Fkotlin-money%2Flatest%2F&label=docs)](https://silicontaiga.github.io/kotlin-money/latest/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
-[![Kotlin](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsilicontaiga%2Fkotlin-money%2Fmain%2Fgradle%2Flibs.versions.toml&query=%24.versions.kotlin&label=Kotlin&logo=kotlin&color=7F52FF)](gradle/libs.versions.toml)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.2%2B-7F52FF?logo=kotlin)](#install)
 
 Exact, explicit money arithmetic for Kotlin/JVM.
 
@@ -77,8 +77,8 @@ import io.github.silicontaiga.money.*
 import io.github.silicontaiga.percentage.*   // only if you apply percentages
 ```
 
-Java 11 bytecode, so it runs on any JVM from 11 up, and on Android with desugaring. The jar declares
-`Automatic-Module-Name: io.github.silicontaiga.money`.
+Java 11 bytecode, so it runs on any JVM from 11 up, and on Android with desugaring. Requires
+Kotlin 2.2 or newer. The jar declares `Automatic-Module-Name: io.github.silicontaiga.money`.
 
 ### Snapshots
 
