@@ -215,7 +215,7 @@ $dokka.location:io.github.silicontaiga.money/Money/withScale/#kotlin.Int#java.ma
 $dokka.location:io.github.silicontaiga.money/RemainderBias.FIRST///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}kotlin-money/io.github.silicontaiga.money/-remainder-bias/-f-i-r-s-t/index.html
 $dokka.location:io.github.silicontaiga.money/RemainderBias.LAST///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}kotlin-money/io.github.silicontaiga.money/-remainder-bias/-l-a-s-t/index.html
 $dokka.location:io.github.silicontaiga.money/RemainderBias///PointingToDeclaration/kotlin-money/io.github.silicontaiga.money/-remainder-bias/index.html
-$dokka.location:io.github.silicontaiga.money/RemainderBias/entries/#/PointingToDeclaration/kotlin-money/io.github.silicontaiga.money/-remainder-bias/entries.html
-$dokka.location:io.github.silicontaiga.money/RemainderBias/valueOf/#kotlin.String/PointingToDeclaration/kotlin-money/io.github.silicontaiga.money/-remainder-bias/value-of.html
-$dokka.location:io.github.silicontaiga.money/RemainderBias/values/#/PointingToDeclaration/kotlin-money/io.github.silicontaiga.money/-remainder-bias/values.html
+$dokka.location:io.github.silicontaiga.money/RemainderBias/entries/#/companion/PointingToDeclaration/kotlin-money/io.github.silicontaiga.money/-remainder-bias/entries.html
+$dokka.location:io.github.silicontaiga.money/RemainderBias/valueOf/#kotlin.String/companion/PointingToDeclaration/kotlin-money/io.github.silicontaiga.money/-remainder-bias/value-of.html
+$dokka.location:io.github.silicontaiga.money/RemainderBias/values/#/companion/PointingToDeclaration/kotlin-money/io.github.silicontaiga.money/-remainder-bias/values.html
 io.github.silicontaiga.money
