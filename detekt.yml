@@ -17,13 +17,13 @@ comments:
   # "documented" mechanical instead of a review checklist item.
   UndocumentedPublicClass:
     active: true
-    excludes: ['**/test/**']
+    excludes: ['**/test/**', '**/compilationTest/**']
   UndocumentedPublicFunction:
     active: true
-    excludes: ['**/test/**']
+    excludes: ['**/test/**', '**/compilationTest/**']
   UndocumentedPublicProperty:
     active: true
-    excludes: ['**/test/**']
+    excludes: ['**/test/**', '**/compilationTest/**']
 
 complexity:
   TooManyFunctions:
@@ -50,4 +50,4 @@ style:
     # The shipped currency table is hundreds of literal scales, and the tests are worked
     # examples full of literal amounts. Neither is a magic number in the sense the rule
     # is looking for.
-    excludes: ['**/test/**', '**/Currencies*.kt']
+    excludes: ['**/test/**', '**/compilationTest/**', '**/Currencies*.kt']
