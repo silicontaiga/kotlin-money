@@ -27,9 +27,9 @@ jobs:
           java-version: 21
 
       # Guards against a tampered gradle-wrapper.jar
-      - uses: gradle/actions/wrapper-validation@v6.4.1
+      - uses: gradle/actions/wrapper-validation@v6.5.0
 
-      - uses: gradle/actions/setup-gradle@v6.4.1
+      - uses: gradle/actions/setup-gradle@v6.5.0
 
       # tests, 100% coverage verification, API dump check, ktlint, detekt
       - name: ./gradlew check
@@ -73,7 +73,7 @@ jobs:
             ${{ matrix.java }}
             21
 
-      - uses: gradle/actions/setup-gradle@v6.4.1
+      - uses: gradle/actions/setup-gradle@v6.5.0
 
       - name: ./gradlew test on Java ${{ matrix.java }}
         run: >-
